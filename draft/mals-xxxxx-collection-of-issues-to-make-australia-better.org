@@ -1,0 +1,71 @@
+* Introduction
+
+MALS: Make Australia Less Silly (or Stupid, or ..)
+
+The aim of this project in to create, document, curate and distribute issues
+and ideas which can be addressed in order to improve Australia and all of the
+people in it.
+
+These documents came about through discussions in the beginning of the
+"Something Better Australia" movement.
+
+In particular the desire to forward the movement based on its founding principles:
+
+- Evidence over ideology :: Practical solutions, grounded in data and
+  peer-reviewed evidence, and measured by outcomes. We judge ideas by results,
+  not where they come from. We listen to the experts, publish our evidence and
+  assumptions, and change course where the evidence does.
+
+- Markets where they work, government where it matters :: A strong economy and
+  compassionate society are mutually dependant. We back competition and free
+  markets to drive growth, opportunity and innovation, grounded in strong public
+  services and a safety net for people who need it.
+
+- Do the right thing, not the easy thing :: We accept the cost of acting for the
+  long term rather than the choicethat wins us votes today. We think in decades,
+  not election cycles, and make choices that leave every generation better off.
+
+- Institutional integrity :: Public trust is the cornerstone of a functional
+  democracy. We commit to radical transparency and accountability, act in the
+  national interest, free from vested interests, and open our decisions to
+  independent evaluation.
+
+- Strength in Difference and Curiosity :: Always wanting to learn from others
+  with a different point of view. We'd rather respectfully argue it out and land
+  on better policy than pretend wee all agree. We debate the ideas, respect the
+  person, and work across party lines in the national interest.
+
+- Pragmatic optimism :: We're optimistic about Australia, not naive about what
+  it takes. Real change comes from hard work., honest trade-offs and results,
+  not slogans. We aim high and plan for reality, treat obstacles as problems to
+  solve, and bring solutions, not just criticism.
+
+- Personal choice, personal responsibility :: People should be free to shape
+  their lives and be responsible for the consequences that follow. We trust
+  people to run their own lives, and we back real choices with real support.
+  
+** What are MALS?
+
+MALS are not ment to be a collection of political policy, but a collection of
+concrete examples of issues, together with the changes than can be made to
+improve the Australian way of life.
+
+Should a government create a policy and create, change or remove the laws which
+allow a MALS issue to be addressed, then it can be marked as resolved.
+
+A MALS is a single document. It may reference other documents, but once accepted
+it cannot be changed.
+
+* Status of a MALS issue
+
+- DRAFT ::
+- ACCEPTED ::
+- ADOPTED ::
+- CLOSED/SUPERSEDED ::
+- CLOSED/ADDRESSED ::
+
+* References
+
+The MALS process is modeled on the RFC document process of the Internet
+Engineering Task Force (IETF).
+
