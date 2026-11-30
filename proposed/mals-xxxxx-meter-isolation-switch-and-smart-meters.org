@@ -1,0 +1,59 @@
+#+ID: prop-8
+#+TITLE: Installation of Meter Isolation Switches and Smart Meter Installations
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: 24 Nov 2026
+#+DESCRIPTION: Smart Meters require isolation swithes to be standards compiant
+#+KEYWORDS: Smart Meters
+JURISDICTION: South Australia
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#solutions][Solutions]]
+
+* Introduction
+
+Smart Meters are being rolled out to customers of the NEM. Meters in South
+Australia are being upgraded free of up-front change, with the expense being
+born by the metering provider, eventually to be passed on to the customer via
+their bill from their energy retailers.
+
+In order to install the new meter safely, the electricity supply needs to be
+turned off (isolated), before the electrical work can be done.
+
+In the last 10 years, the Australian electrical wiring rules for homes have been
+changed to include a meter isolation switch or circuit breaker on the power
+supply to a residence. This is in addition to the master switch to the house,
+and allows work to be done on the meter, without having the electrical
+company (South Australian Power Networks - SAPN -in South Australia) be booked
+to disconnect in the street.
+
+With a meter isolation switch, the electricity supply can be isolated in the
+meterbox, as the electrical work is being done.
+
+It is not illegal to not have this meter isolation switch, if the house was
+built before the rule was changed. In order to install the meter isolation
+switch the electricity supply also needs to be turned off, but once this is
+installed, booking a disconnection from SAPN, together with being charged for
+their time, is no longer needed.
+
+The issue is that the process for installing the smart meters does not allow for
+a meter isolation switch to be installed at the same time.
+
+Here is an opportunity for the energy industry create some social capital with
+their customers by also installing the isolation switch at the same time as the
+smart meter, which can then be used in the future for servicing, if required.
+This saves the effort and cost of an additional callout on the power network
+company (whenever it might be needed) and brings the home installation into line
+with the wiring rules.
+
+* Solutions
+
+- Install a Meter Isolation Switch together with the Smart Meter, if thee isn't
+  one present ::
+
+- Provide a voucher to the home owner to allow them to schedule the installation
+  of an isolation switch with the electricity company, free of an additional
+  charge.
+
+  

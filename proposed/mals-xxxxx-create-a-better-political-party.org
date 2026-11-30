@@ -1,6 +1,16 @@
-* Status
-- Status: Draft
-  
+#+ID: prop-2
+#+TITLE: Create a Better Political Party
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Mon 30 Nov 2026
+#+DESCRIPTION: Describe the need to have a better Australian Political party
+#+KEYWORDS: Politics
+#+STATUS: PROPOSED
+#+WORKING_GROUP: SBA Working Group
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+
 * Introduction
 
 As stated as the "Our Purpose" for the Something Better Australia movement:

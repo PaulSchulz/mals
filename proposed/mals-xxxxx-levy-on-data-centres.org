@@ -1,13 +1,35 @@
+#+ID: prop-6
+#+TITLE: Levy on Data Centres
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: 2026-11-24 Tue
+#+DESCRIPTION: Levy on Data Centres
+#+KEYWORDS: Resources, Tax
+#+STATUS: PROPOSED
+#+WORKING_GROUP: SBA Working Group
+
 * Introduction
 
 - Proposal :: 5% levy on data centres
 
+  #+begin_quote
   $500 million. That's what a modest 5% levy on data centres starting 1 January
   next year would generate by the end of 2030.
 
-  It's the equivalent of the entire amount we spend annually on new social
-  an affordable housing through the Housing Australia Future Fund. That's housing
+  It's the equivalent of the entire amount we spend annually on new social an
+  affordable housing through the Housing Australia Future Fund. That's housing
   for Australians who desperately need it.
+
+  - David Pocock, Senator ACT
+#+end_quote
+
+* Discussion
+
+Other forms of land use (farming and industries) are required to pay levies for
+a variety of activities. Eg. Farmers pay to support biosecurity services.
+
+We do not understand the risks or benefits of the industries that use data
+centres. 
 
 * References
 

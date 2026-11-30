@@ -1,0 +1,45 @@
+#+ID: prop-7
+#+TITLE: Make the container scheme more useful
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Fri, 27 Nov 2026
+#+KEYWORDS: Scheme, Recycling
+#+STATUS: PROPOSED
+
+* Introduction
+The drink container deposit scheme was first implemented in 
+South Australia as an anti-littering initiative in 1977. 
+It grew into a fundraising mechanism for for anyone wanting
+to raise funds for any activity. 
+
+Community groups, childresn sports and hobbies, family activities
+have all benefited from the scheme. The scheme has also be used 
+by 'rough sleepers' and those with despirate needs to be able to 
+help themselves.
+
+The original container deposit in 1977 was 5 cents, which would
+now be worth between 35 and 37 cents.
+
+The current container deposit amoutn is 10 cents per container.
+
+With the recent inflation and cost-of-living increases,
+the current container deposit amount is now well under the value
+set in the original scheme.
+
+* Recommendation
+
+That:
+- The container deposit amount be raised to $0.50. 
+- Legislate a mechanism for indexing the deposit amount in order
+  maintain its value.
+
+* Considerations
+In recent times there has been an increase in metal theft, including 
+brass plaques and statues.  It is felt that a lot of these are 
+oppotunistic petty thefts where the motive is quick cash. By providing
+an alternative mechanism is hoped to decrease this crime, and the
+reduce the community impact.    
+
+ * References
+ - Wikipedia: 
+ - South Australian Legislation:

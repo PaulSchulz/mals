@@ -1,13 +1,35 @@
+#+ID: prop-3
+#+TITLE: Make Lobbying more Transparent
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Mon 30 Nov 2026
+#+DESCRIPTION: Improve the transpaency on how lobbyiests meet with parliamentarians.
+#+KEYWORDS: Politics
+#+STATUS: PROPOSED
+#+WORKING_GROUP: SBA Working Group
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#reference][Reference]]
+
 * Introduction
+The aim is to improve the transpaency on how lobbyists meet with
+parliamentarians so that politicians are held accountable, and make decisions in
+the best interest of their constituents.
 
 - Proposal :: Expand the Lobbying Register
 
+  #+begin_quote
   80% of lobbyists are not on the lobbyist register.
 
   Lobbying plays a legitmate role in our democracy. But it needs to be done out
   in the open, with transparency and appropriate regulation.
 
   Not in the dark behind closed doors.
+
+  - David Pocock, Senator ACT
+  #+end_quote
+  
 
 * Reference
 

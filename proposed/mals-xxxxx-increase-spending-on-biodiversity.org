@@ -1,7 +1,22 @@
+#+ID: prop-5
+#+TITLE: Improve biodiversity programs
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Mon 30 Nov 2026
+#+DESCRIPTION: Improve the biodiverity and conservation programs.
+#+KEYWORDS: Biodiversity, Conservation
+#+STATUS: PROPOSED
+#+WORKING_GROUP: SBA Working Group
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
+
 * Introduction
 
 - Proposal :: Increase the spending on biodiversity programs
 
+#+begin_quote
   6c out of every $100. That s how much of the federal budget is spent on
   on-ground biodiverisity and Nature conservation programs.
 
@@ -12,6 +27,9 @@
   the history of humans on the continent.
 
   That to me, is unacceptable.
+
+  - David Pocock, Senator ACT
+#+end_quote
 
 * References
 

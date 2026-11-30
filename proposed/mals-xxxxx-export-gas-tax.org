@@ -1,11 +1,31 @@
+#+ID: prop-4
+#+TITLE: Australians need to benefit from the use of Australian Natural Resources
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Mon 30 Nov 2026
+#+DESCRIPTION: Australians need to benefit from use of natural resources
+#+KEYWORDS: Resources, Tax
+#+STATUS: PROPOSED
+#+WORKING_GROUP: SBA Working Group
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+
 * Introduction
+Australia contains a large amount of natural resources. The commercial
+exploitation of these resources should directly and transparently benefit all of
+the Australian people.
 
 - Proposal :: 25% Gas Export Tax, would raise $17 billion per year.
 
+#+begin_quote
 $17 billion. That's how much we could conservatively raise from a 25% gas export
-tax. Every. Single. Year.
+tax. Every. Single. Year." 
 
-It's money that belongs to all people.
+It's money that belongs to all Australians.
+
+- David Pocock, Senator ACT
+#+end_quote
 
 - Reference :: David Pocock, Senator ACT. Inaugral speech to National Press
   Club, 21 Oct 2026
