@@ -1,10 +1,11 @@
 #+ID: prop-7
-#+TITLE: Make the container scheme more useful
+#+TITLE: Update the Container Deposit Scheme
 #+AUTHOR: Paul Schulz
 #+EMAIL: paul@mawsonlakes.org
 #+DATE: Fri, 27 Nov 2026
 #+KEYWORDS: Scheme, Recycling
 #+STATUS: PROPOSED
+#+DESCRIPTION: Update the Container Deposit Scheme with larger deposit amount.
 
 * Introduction
 The drink container deposit scheme was first implemented in 

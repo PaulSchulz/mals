@@ -1,5 +1,5 @@
 #+ID: mals-1
-#+TITLE: A Collection of the Issues to Make Australia Better
+#+TITLE: Make Australia Better
 #+AUTHOR: Paul Schulz
 #+EMAIL: paul@mawsonlakes.org
 #+DATE: 2026-11-24 Tue
@@ -17,7 +17,6 @@
 - [[#references][References]]
 
 * Introduction
-
 MALS: Make Australia Less Silly (or Stupid, or ..)
 
 The aim of this project in to create, document, curate and distribute issues
@@ -76,10 +75,14 @@ it cannot be changed.
 
 * Document keywords
 
-At the top of the document, these provide meta-information on the contents of
-the rest of the document.
+At the top of the document document keywords provide meta-information
+on the contents of the rest of the document.
 
-#+begin_quote
+The most common  of these are:
+#+begin_src text
+#+ID: The document identifier. When a proposal, this can be a free-form
+      string. After acceptance as a draft, the document is given a identifier
+      of the form 'mals-N' where N is a sequential number.
 #+TITLE: The document title.
 #+SUBTITLE: — A secondary title.
 #+AUTHOR: — The author's name (defaults to user-full-name).
@@ -87,7 +90,7 @@ the rest of the document.
 #+DATE: — A date, Org timestamp, or format string.
 #+DESCRIPTION: — A summary of the document (e.g., for HTML meta tags).
 #+KEYWORDS: — Meta keywords for indexing/SEO.
-#+end_quote
+#+end_src
 
 * Status of a MALS issue
 
