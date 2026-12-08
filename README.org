@@ -1,0 +1,19 @@
+#+TITLE: README
+#+TYPE: Informational
+
+* Make Australia Better (MALS) Documentation
+
+MALS: Make Australia Less Silly (or Stupid, or ..)
+
+The aim of this project in to create, document, curate and distribute issues and
+ideas which can be addressed in order to improve Australia and all of the people
+in it.
+
+These documents came about through discussions in the beginning of the
+"Something Better Australia" movement.
+
+* Index
+
+See [[file:index.org][Index]] for a list of the included documents.
+
+See [[file:pdf/index.pdf][Index (PDF)]] for an index to the PDF version.

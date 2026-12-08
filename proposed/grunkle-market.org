@@ -1,0 +1,47 @@
+#+ID: prop-10
+#+TITLE: Using the Grunkle Market
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Tue 1 Dec 2026
+#+TYPE: Informational
+
+* Contents :TOC:
+
+* Introduction
+Grunkles (G$) and the Grunkle Market is a mechanism, like voting with
+'likes', to indicate personal interest in and support of a particular
+MALS document and wanting to see progress made on a particular issue.
+
+This documewnt describes this mechanism, and how to use it.  
+
+* What is the Grunkle Market?
+The Grunkle Market is a plave where tokens (Yes and No) ca be traded.
+A 'Yes' token indicates support for a particular outcome,
+and a 'No' indicates support of the opposite.
+
+Together, the value of a *Yes* and a *No* add up to one Grunkle.
+So, at any time, if you have one Grunkle (G$1.00) in your account,
+it can be traded for a *Yes* and a *No* tokens. 
+This is called 'minting tokens'.
+You can also, at any time, do the reverse. 
+Combining (unminting) a *Yes* and a *No* token will credit 
+a Grinkle (G$1.00) to your account.
+
+Why are *Yes* and *No* tokens useful?
+
+In the first instance, when the proposal is resolved Yes or No, 
+more about that later, tokens corresponding to that result are
+paid G$1.00. Token owners are credited the appropriate amount, 
+the market is then closed and all tokens are removed.
+
+In the meantime, while waiting foe this to occur tokens can
+be bought and sold on the Grunkle market for 
+values between G$0.00 and G$1.00
+
+How is this useful?
+
+If you are the author of a document and you would like it edited so that it
+can be accepted as a draft (which is the job of an editor) you can pay them 
+Grunkles to do that. You can sell them a *Yes* token for G$0.00.
+
+

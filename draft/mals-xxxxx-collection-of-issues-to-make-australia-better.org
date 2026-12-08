@@ -1,5 +1,5 @@
 #+ID: mals-1
-#+TITLE: Make Australia Better
+#+TITLE: Make Australia Better (MALS) Documentation
 #+AUTHOR: Paul Schulz
 #+EMAIL: paul@mawsonlakes.org
 #+DATE: 2026-11-24 Tue
@@ -7,7 +7,9 @@
 #+KEYWORDS: MALS, summary, Something Better Australia
 #+STATUS: DRAFT
 #+WORKING_GROUP: SBA Working Group
-#+INTENDED_STATUS: Informational
+#+EDITOR_NAME: Paul Schulz
+#+EDITOR_EMAIL: paul@mawsonlakes.org
+#+TYPE: Informational
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
@@ -64,7 +66,7 @@ movement based on its founding principles:
 
 A MALS document is a documented issue which affects Australians in their
 day-to-day life, together with the changes than could be made to fix the problem
-and improve the situation for the Australian way of life.
+and improve the situation for the Australians that it affects.
 
 MALS are not ment to be political policy. Should a government create, change or
 remove the laws which address a MALS issue or the situation changes for the
@@ -90,22 +92,29 @@ The most common  of these are:
 #+DATE: — A date, Org timestamp, or format string.
 #+DESCRIPTION: — A summary of the document (e.g., for HTML meta tags).
 #+KEYWORDS: — Meta keywords for indexing/SEO.
+#+WORKING_GROUP: - The group sponsoring this document.
+#+TYPE: - The type of this document - eg. Informational, Issue
+#+JURISTICTION: - Does this document only refer to particular Australian regions.
 #+end_src
 
 * Status of a MALS issue
 
-- PROPOSED ::
-- DRAFT ::
-- ACCEPTED ::
-- ADOPTED ::
-- CLOSED/SUPERSEDED ::
-- CLOSED/ADDRESSED ::
+- PROPOSED :: Initial version of a MALS document. Discuss.
+- DRAFT :: Accepted as a draft. Discussed without additional changes.
+- ACCEPTED :: Accepted as a document which can be used in policy formation.
+- ADOPTED :: Officially adopted document which informs policy. 
+- CLOSED/SUPERSEDED :: MALS document has been superseded and no longer applicable.
+- CLOSED/ADDRESSED :: The MALS document issue has been addresses.
+- CLOSED/WITHDRAWN :: MALS document has been withdrawn.
 
 Process
 #+begin_src ascii
-  PROPOSED ---> DRAFT -.-> ACCEPTED -.-> ADOPTED -.-> CLOSED/ADDRESSED
-                       |             |            |
-                       `------->-----`------>-----`-> CLOSED/SUPERSEDED
+  PROPOSED -.-> DRAFT -.-> ACCEPTED -.-> ADOPTED -.--> CLOSED/ADDRESSED
+            |          |             |            |
+            |          |             |            |
+            |          |`----------->|`----------->`-> CLOSED/SUPERSEDED
+            |          |             |
+            `--------->`------------>`---------------> CLOSED/WITHDRAWN
 #+end_src
 * References
 

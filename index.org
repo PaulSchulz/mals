@@ -1,0 +1,48 @@
+#+TITLE: MALS Index
+#+TYPE: Informational
+
+* Contents :TOC:
+- [[#by-status][By Status]]
+  - [[#proposed][Proposed]]
+  - [[#draft][Draft]]
+  - [[#accepted][Accepted]]
+  - [[#adopted][Adopted]]
+  - [[#closedsuperseded][Closed/Superseded]]
+  - [[#closedaddresses][Closed/Addresses]]
+  - [[#closedwithdrawn][Closed/Withdrawn]]
+
+* By Status
+
+** Proposed
+- [[file:proposed/mals-xxxxx-create-a-better-political-party.org][prop-2 Create a Better Political Party]]
+- [[file:proposed/mals-xxxxx-expand-the-lobbyist-register.org][prop-3 Make Lobbying more Transparent]]
+- [[file:proposed/mals-xxxxx-export-gas-tax.org][prop-4 Australians need to benefit from the use of Australian Resources]]
+- [[file:proposed/mals-xxxxx-increase-spending-on-biodiversity.org][prop-5 Improve biodiversity programs]]
+- [[file:proposed/mals-xxxxx-levy-on-data-centres.org][prop-6 Levy on Data Centres]]
+- [[file:proposed/mals-xxxxx-update-container-depoit-scheme.org][prop-7 Update the Container Deposit Scheme]]
+- [[file:proposed/mals-xxxxx-meter-isolation-switch-and-smart-meters.org][prop-8 Installation of Meter Isolation Switches and Smart Meter Installations]]
+- [[file:proposed/adelaide-park-lands.org][prop-9 Best use of Adelaide Park Lands]]
+- [[file:proposed/grunkle-market.org][prop-10 Using the Grunkle Market]]
+- [[file:proposed/sustainable-housing-development.org][prop-11 Creating a Better Housing Industry]]
+- [[file:proposed/better-aged-care.org][prop-12 Better Aged Care]]
+- [[file:proposed/accurate-political-achievements-and-scorecards.org][prop-13 Accurate Political Achievements and Scorecards]]
+- [[file:proposed/issue.org][prop-14 A new issue paper]]
+- [[file:proposed/create-a-government-bank.org][prop-15 Create a Government Bank]]
+- [[file:proposed/inflation-caused-by-corporate-profits.org][prop-16 Inflation Caused By Corporate Profits]]
+- [[file:proposed/make-australian-politics-work-better.org][prop-17 Make Australian Politics Work Better]]
+- [[file:proposed/policies-schemes-and-reviews.org][prop-18 Policies Schemes and Reviews]]
+- [[file:proposed/public-supermarkets.org][PROP-18 Public Supermarkets]]
+
+** Draft
+- [[file:draft/mals-xxxxx-collection-of-issues-to-make-australia-better.org][mals-1 Make Australia Better (MALS) Documentation]]
+
+** Accepted
+
+** Adopted
+
+** Closed/Superseded
+
+** Closed/Addresses
+
+** Closed/Withdrawn
+

@@ -1,0 +1,14 @@
+#+ID: prop-13
+#+TITLE: Accurate Political Achievements and Scorecards
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Fri 4 Dec 2026
+
+* Contents :TOC:
+
+* Introduction
+There is a big difference between announcing that something will be done, 
+and then actually doing it. Governments need to be scored on
+what they actually achieve, rather than what they say they are going to do.
+
+The source of the idea for this document came from Facebook - The Snark Tank

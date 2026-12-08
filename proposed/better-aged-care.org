@@ -1,0 +1,13 @@
+#+ID: prop-12
+#+TITLE: Better Aged Care
+#+AUTHOR: Paul Schulz 
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Wed 2 Dec 2026
+#+EDITOR: Paul Schulz <paul@mawsonlakes.org>
+
+* Contents :TOC:
+
+* Introduction
+Australia has an aging population which hasn't been effectively planned for.
+
+The source of the idea for this document came from Facebook - The Snark Tank

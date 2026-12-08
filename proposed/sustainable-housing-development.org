@@ -1,0 +1,17 @@
+#+ID: prop-11
+#+TITLE: Creating a Better Housing Industry
+#+AUTHOR: Paul Schulz
+#+EMAIL: paul@mawsonlakes.org
+#+DATE: Wed 2 Dec 2026
+
+* Introduction
+Housing development in Australia is not meeting the needs of Australians.
+
+The 2026 housing affordabilty crises is being addressed by releases of new land for development, 
+and removal of capital gains concessions and negative gearing.
+
+This is an issue which needs to be addressed with a long term strategic plan.
+
+* References
+The original idea for this document came from 
+Facebook - The Snark Tank

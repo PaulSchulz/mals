@@ -1,5 +1,5 @@
 #+ID: prop-4
-#+TITLE: Australians need to benefit from the use of Australian Natural Resources
+#+TITLE: Australians need to benefit from the use of Australian Resources
 #+AUTHOR: Paul Schulz
 #+EMAIL: paul@mawsonlakes.org
 #+DATE: Mon 30 Nov 2026
@@ -10,6 +10,10 @@
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
+- [[#references][References]]
+  - [[#david-pocock-senator-act][David Pocock, Senator ACT]]
+  - [[#john-curtin-research-centre][John Curtin Research Centre]]
+  - [[#rod-sims][Rod Sims]]
 
 * Introduction
 Australia contains a large amount of natural resources. The commercial
@@ -27,9 +31,29 @@ It's money that belongs to all Australians.
 - David Pocock, Senator ACT
 #+end_quote
 
-- Reference :: David Pocock, Senator ACT. Inaugral speech to National Press
+* References
+
+** David Pocock, Senator ACT
+David Pocock, Senator ACT. Inaugral speech to National Press
   Club, 21 Oct 2026
 
   17 Billion Dollars - Money raised from 25% gas export tax
   https://www.youtube.com/live/rsd5G0vZFQo?si=_-5uW5ehsDn3hbzV&t=989
 
+*** Action
+Find out more and email your MP.
+
+https://www.ourgas.com.au/
+
+** John Curtin Research Centre
+Report: Bottled Off
+https://curtinrc.org/publications/
+
+https://curtinrc.org/wp-content/uploads/2026/11/Bottled-Off-Policy-Report-No.-17-DIGITAL.pdf
+
+** Rod Sims
+Rod Sims, The Guardian, 26 Nov 2026
+
+Former ACCC chair and current chair of the Superpower Institute.
+
+https://www.theguardian.com/commentisfree/2026/nov/26/its-time-for-australia-to-tax-our-gas-industry-it-is-a-public-policy-no-brainer
