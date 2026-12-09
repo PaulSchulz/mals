@@ -1,11 +1,13 @@
-#+ID: PROP-18
+#+ID: prop-19
 #+TITLE: Public Supermarkets
 #+AUTHOR: Paul Schulz
 #+EMAIL: paul@mawsonlakes.org
 #+EDITOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-12-06
 
+* Contents :TOC:
 
+* Introduction
 
 #+begin_quote
 Everyone should be able to afford healthy food, without the profit-driven price

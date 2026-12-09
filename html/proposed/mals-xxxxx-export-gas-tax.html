@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" /><meta content="width=device-width, initial-scale=1" name="viewport" /><title>Australians need to benefit from the use of Australian Resources</title><script>(function () { var saved = window.localStorage.getItem('mals-theme');
+      var dark = saved === 'dark' || (saved !== 'light' &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    }());</script><style>@font-face { font-family: 'Quicksand';
+     src: url('../fonts/Quicksand.ttf') format('truetype');
+     font-weight: 300 700; font-style: normal; font-display: swap; }
+   :root { color-scheme: light;
+     --page-bg: #f4f0e8; --page-text: #1e1a14; --surface: #fffdf9;
+     --surface-muted: #f4f0e8; --border: #e3dacb; --border-strong: #cbbfaa;
+     --text-muted: #5e584e; --link: #1a4b78; --link-hover: #a63e2b;
+     --primary: #1f4d3a; --primary-deep: #173c2d; --primary-text: #1f4d3a;
+     --primary-foreground: #f7f4ee; --header-button-bg: #f7f4ee;
+     --header-button-fg: #1f4d3a; --header-button-hover: #fff; --accent: #f0c46b;
+     --banner-bg: #e5efe8; --badge-bg: #e7efe9; --chip-bg: #efe6d6;
+     --id-badge-bg: #e5e7eb; --id-badge-text: #394150;
+     --blockquote-border: #c4b49a; --error: #6b3a2a; --warning: #8a3025;
+     --note: #6a6358; --outline: #1e1a14; --progress-low: #8d3a2a;
+     --progress-mid: #d2b15a; --progress-high: #1f4d3a; }
+   :root[data-theme="dark"] { color-scheme: dark;
+     --page-bg: #111714; --page-text: #e4ece7; --surface: #1a231e;
+     --surface-muted: #222d27; --border: #34443a; --border-strong: #526257;
+     --text-muted: #b1bdb5; --link: #a8c9f0; --link-hover: #ffd0a6;
+     --primary: #2d6547; --primary-deep: #234f39; --primary-text: #9bd5b2;
+     --primary-foreground: #f1f7f3; --header-button-bg: #e4ece7;
+     --header-button-fg: #173c2d; --header-button-hover: #fff; --accent: #f0cf79;
+     --banner-bg: #25382c; --badge-bg: #254536; --chip-bg: #343c35;
+     --id-badge-bg: #343c35; --id-badge-text: #d3d8d4;
+     --blockquote-border: #607367; --error: #ffb4a2; --warning: #ffb4a2;
+     --note: #b1bdb5; --outline: #e4ece7; --progress-low: #c87460;
+     --progress-mid: #e6c46c; --progress-high: #7fc49c; }
+   body { margin: 0; background: var(--page-bg); color: var(--page-text);
+     font-family: 'Quicksand', 'Segoe UI', 'Noto Sans', sans-serif;
+     font-size: 18px; font-weight: 500; line-height: 1.55; }
+   h1, h2, h3, h4, h5 { font-weight: 600; }
+   a { color: var(--link); font-weight: 600; text-decoration: none;
+     transition: color 120ms ease; }
+   a:hover, a:focus-visible { color: var(--link-hover); }
+   a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+   .top { position: sticky; top: 0; z-index: 5; }
+   header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+     gap: 1rem; padding: 1rem 1.5rem; background: var(--primary); color: var(--primary-foreground); }
+   header a { color: inherit; }
+   header a:hover, header a:focus-visible { color: var(--accent); }
+   .brand { display: flex; flex-direction: column; }
+   .brand strong { font-weight: 600; font-size: 1.35rem; line-height: 1; letter-spacing: 0.04em; }
+   .brand span { font-size: 0.85rem; line-height: 1.3; opacity: 0.85; }
+   header button { font-weight: 600; font-size: 0.85em; line-height: 1; font-family: inherit;
+     color: var(--header-button-fg); background: var(--header-button-bg);
+     border: 0; border-radius: 999px; padding: 0.55rem 0.95rem;
+     cursor: pointer; }
+   header button:hover { background: var(--header-button-hover); }
+   main { max-width: 68rem; margin: 0 auto; padding: 1.5rem; }
+   .status-group { margin: 0 0 1.6rem; }
+   .status-group h2 { margin: 0 0 0.65rem; font-size: 0.8rem; line-height: 1; letter-spacing: 0.08em;
+     text-transform: uppercase; color: var(--primary-text); }
+   .docs { display: flex; flex-direction: column; gap: 0.5rem; list-style: none; padding: 0; margin: 0; }
+   .docs article.plain { display: block; }
+   .docs article { display: grid; grid-template-columns: minmax(0, 1fr) 24rem; gap: 0.4rem;
+     align-items: start; background: var(--surface); border: 1px solid var(--border);
+     border-radius: 8px; padding: 0.5rem 0.7rem 0.6rem; }
+   .docs h3, article.document h1 { overflow-wrap: break-word; }
+   .docs h3 { margin: 0 0 0.35rem; font-size: 1.25rem; line-height: 1.3; }
+   .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; margin-bottom: 0.4rem;
+     color: var(--text-muted); font-size: 0.82rem; line-height: 1.3; }
+   .document-meta { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0.25rem 0; }
+   .meta-badge { display: inline-flex; align-items: center; border-radius: 999px;
+     padding: 0.05rem 0.5rem; font-weight: 600; font-size: 0.75rem; background: var(--chip-bg); }
+   .meta-badge.meta-status { color: var(--page-text); }
+   .meta-badge.meta-id { background: var(--id-badge-bg); color: var(--id-badge-text); }
+   .meta-badge.meta-type { color: var(--progress-high); }
+   .meta-badge.meta-labels { color: var(--link); }
+   .meta-badge .label { margin-right: 0.2rem; }
+   .badge { background: var(--badge-bg); color: var(--primary-text); border-radius: 999px;
+     padding: 0.05rem 0.5rem; font-weight: 600; }
+   .file-metadata-box { background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+     padding: 0.9rem 1rem; }
+   .file-metadata-box h2 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+   .file-metadata { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+   .file-metadata-main { flex: 1; min-width: 0; }
+   .file-metadata .source-line { margin: 0 0 0.3rem; overflow: hidden; font-size: 0.75rem;
+     white-space: nowrap; text-overflow: ellipsis; }
+   .file-metadata .path { white-space: nowrap; }
+   .file-metadata .status-line { margin: 0; font-size: 0.9rem; }
+   .file-metadata a.download { align-self: flex-start; flex: none; display: inline-block;
+     background: var(--primary); color: var(--primary-foreground);
+     border-radius: 999px; padding: 0.25rem 0.55rem; font-size: 0.8rem; line-height: 1.3; }
+   .file-metadata a.download:hover { background: var(--primary-deep); }
+   article.document { background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
+     padding: 1.25rem 1.4rem 1.6rem; max-width: 42rem; }
+   article.document h1 { margin: 0 0 0.8rem; font-size: 1.8rem; line-height: 1.25; }
+   article.document h2 { margin: 1.4rem 0 0.4rem; font-size: 1.25rem; }
+   article.document h3, article.document h4, article.document h5 { margin: 1.1rem 0 0.3rem; }
+   article.document p { margin: 0.6rem 0; }
+   article.document ul { padding-left: 1.2rem; }
+   article.document li > ul { margin: 0.15rem 0 0.35rem; }
+   article.document li { margin: 0.35rem 0; }
+   article.document blockquote { margin: 0.8rem 0; padding: 0.15rem 0 0.15rem 1rem;
+     border-left: 3px solid var(--blockquote-border); white-space: pre-wrap; }
+   article.document pre { margin: 0.8rem 0; padding: 0.75rem 0.9rem; overflow-x: auto;
+     background: var(--surface-muted); border-radius: 6px;
+     font-family: ui-monospace, 'Cascadia Code', monospace;
+     font-size: 0.86rem; line-height: 1.45; font-weight: 500; }
+   article.document pre code { font-family: inherit; }
+   .term, article.document dt { font-weight: 600; }
+   article.document dt { margin-top: 0.85rem; }
+   article.document dd { margin: 0.15rem 0 0.35rem 1.5rem; }
+   .tally { color: var(--primary-text); font-weight: 600; }
+   @media (max-width: 800px) {
+     .docs article, .doc-layout { display: flex; flex-direction: column; }
+     aside.rail { width: auto; }
+     main { padding: 1rem; }
+     article.document { padding: 1rem; }
+   }</style></head><body><div><div class="top"><header><a class="brand" href="../index.html"><strong>MALS</strong></a></header></div><main><article class="document"><div class="document-meta"><span class="meta-badge meta-status">Proposed</span><span class="meta-badge meta-id">prop-4</span></div><h1>Australians need to benefit from the use of Australian Resources</h1><h2 id="contents">Contents</h2><ul><li><a href="#introduction">Introduction</a></li><li><a href="#references">References</a><ul><li><a href="#david-pocock-senator-act">David Pocock, Senator ACT</a></li><li><a href="#john-curtin-research-centre">John Curtin Research Centre</a></li><li><a href="#rod-sims">Rod Sims</a></li></ul></li></ul><h2 id="introduction">Introduction</h2><p>Australia contains a large amount of natural resources. The commercial exploitation of these resources should directly and transparently benefit all of the Australian people.</p><dl><dt>Proposal</dt><dd>25% Gas Export Tax, would raise $17 billion per year.</dd></dl><blockquote>$17 billion. That's how much we could conservatively raise from a 25% gas export
+tax. Every. Single. Year." 
+
+It's money that belongs to all Australians.
+
+- David Pocock, Senator ACT</blockquote><h2 id="references">References</h2><h3 id="david-pocock-senator-act">David Pocock, Senator ACT</h3><p>David Pocock, Senator ACT. Inaugral speech to National Press   Club, 21 Oct 2026</p><p>17 Billion Dollars - Money raised from 25% gas export tax   <a href="https://www.youtube.com/live/rsd5G0vZFQo?si=_-5uW5ehsDn3hbzV&amp;t=989">https://www.youtube.com/live/rsd5G0vZFQo?si=_-5uW5ehsDn3hbzV&t=989</a></p><h4 id="action">Action</h4><p>Find out more and email your MP.</p><p><a href="https://www.ourgas.com.au/">https://www.ourgas.com.au/</a></p><h3 id="john-curtin-research-centre">John Curtin Research Centre</h3><p>Report: Bottled Off <a href="https://curtinrc.org/publications/">https://curtinrc.org/publications/</a></p><p><a href="https://curtinrc.org/wp-content/uploads/2026/11/Bottled-Off-Policy-Report-No.-17-DIGITAL.pdf">https://curtinrc.org/wp-content/uploads/2026/11/Bottled-Off-Policy-Report-No.-17-DIGITAL.pdf</a></p><h3 id="rod-sims">Rod Sims</h3><p>Rod Sims, The Guardian, 26 Nov 2026</p><p>Former ACCC chair and current chair of the Superpower Institute.</p><p><a href="https://www.theguardian.com/commentisfree/2026/nov/26/its-time-for-australia-to-tax-our-gas-industry-it-is-a-public-policy-no-brainer">https://www.theguardian.com/commentisfree/2026/nov/26/its-time-for-australia-to-tax-our-gas-industry-it-is-a-public-policy-no-brainer</a></p></article></main></div></body></html>

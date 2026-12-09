@@ -4,18 +4,19 @@
 #+EMAIL: paul@mawsonlakes.org
 #+DATE: Tue 1 Dec 2026
 #+TYPE: Informational
+#+STATUS: PROPOSAL
 
 * Contents :TOC:
 
 * Introduction
 Grunkles (G$) and the Grunkle Market is a mechanism, like voting with
-'likes', to indicate personal interest in and support of a particular
+'likes', to indicate interest in and support of a particular
 MALS document and wanting to see progress made on a particular issue.
 
-This documewnt describes this mechanism, and how to use it.  
+This document describes this mechanism, and how to use it.  
 
 * What is the Grunkle Market?
-The Grunkle Market is a plave where tokens (Yes and No) ca be traded.
+The Grunkle Market is a place where tokens (Yes and No) ca be traded.
 A 'Yes' token indicates support for a particular outcome,
 and a 'No' indicates support of the opposite.
 
