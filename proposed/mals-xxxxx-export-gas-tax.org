@@ -1,12 +1,13 @@
 #+ID: prop-4
 #+TITLE: Australians need to benefit from the use of Australian Resources
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Mon 30 Nov 2026
 #+DESCRIPTION: Australians need to benefit from use of natural resources
 #+KEYWORDS: Resources, Tax
-#+STATUS: PROPOSED
+#+EDITOR: Paul Schulz <paul@mawsonlakes.org>
 #+WORKING_GROUP: SBA Working Group
+#+TYPE: Issue
+#+STATUS: Proposed
 
 * Contents :TOC:
 - [[#introduction][Introduction]]

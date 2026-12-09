@@ -1,13 +1,16 @@
 #+ID: prop-15
 #+TITLE: Create a Government Bank
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Fri 3 Dec 2026
+#+KEYWORDS: Banking, Finance
+#+TYPE: Issue
+#+STATUS: PROPOSED
 
 * Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
 
 * Introduction
-
 
 The Greens have a plan to make banking fairer and mortgages cheaper. 
 
@@ -19,7 +22,7 @@ Banking is an essential public service. Providing services for people, not creat
 
 This issue was raised by Abigail Boyd, Greens MP in New South Wales.
 
-https://www.abigailboyd.org/publicbanklaunch
+* References
 
-* Reference
+https://www.abigailboyd.org/publicbanklaunch
 

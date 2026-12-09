@@ -1,10 +1,10 @@
 #+ID: prop-7
 #+TITLE: Update the Container Deposit Scheme
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Fri, 27 Nov 2026
-#+KEYWORDS: Scheme, Recycling
-#+STATUS: PROPOSED
+#+KEYWORDS: Schemes, Recycling
+#+TYPE: Issue
+#+STATUS: Proposed
 #+DESCRIPTION: Update the Container Deposit Scheme with larger deposit amount.
 
 * Introduction

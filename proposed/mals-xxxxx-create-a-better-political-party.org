@@ -1,15 +1,16 @@
 #+ID: prop-2
 #+TITLE: Create a Better Political Party
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Mon 30 Nov 2026
 #+DESCRIPTION: Describe the need to have a better Australian Political party
 #+KEYWORDS: Politics
-#+STATUS: PROPOSED
 #+WORKING_GROUP: SBA Working Group
+#+TYPE: Issue
+#+STATUS: Proposed
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
+- [[#references][References]]
 
 * Introduction
 
@@ -21,3 +22,5 @@ measuring ourselves against long-term outcomes rather than election cycles, and
 designing policy that unlocks the full potential of every individual, community
 and industry.
 
+* References
+See: https://somethingbetteraustralia.com

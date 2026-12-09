@@ -1,11 +1,13 @@
 #+ID: prop-19
-#+TITLE: Public Supermarkets
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
-#+EDITOR: Paul Schulz <paul@mawsonlakes.org>
+#+TITLE: Establish Public Supermarkets
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-12-06
+#+TYPE: Issue
+#+STATUS: Proposed
 
 * Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
 
 * Introduction
 
@@ -48,3 +50,6 @@ Cheaper groceries. Vote 1 Greens.
 - Sue Higginson, Greens MP
 #+end_quote
 
+* References
+
+Link: https://www.abc.net.au/news/2026-10-06/green-institute-proposal-public-supermarkets-break-duopoly/107228700

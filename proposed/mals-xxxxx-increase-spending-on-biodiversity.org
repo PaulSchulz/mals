@@ -1,11 +1,11 @@
 #+ID: prop-5
 #+TITLE: Improve biodiversity programs
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Mon 30 Nov 2026
 #+DESCRIPTION: Improve the biodiverity and conservation programs.
 #+KEYWORDS: Biodiversity, Conservation
-#+STATUS: PROPOSED
+#+STATUS: Proposed
+#+TYPE: Issue 
 #+WORKING_GROUP: SBA Working Group
 
 * Contents :TOC:
@@ -14,7 +14,7 @@
 
 * Introduction
 
-- Proposal :: Increase the spending on biodiversity programs
+- Proposal :: Increase spending on biodiversity programs
 
 #+begin_quote
   6c out of every $100. That s how much of the federal budget is spent on

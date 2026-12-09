@@ -1,18 +1,19 @@
 #+ID: prop-3
 #+TITLE: Make Lobbying more Transparent
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Mon 30 Nov 2026
 #+DESCRIPTION: Improve the transpaency on how lobbyiests meet with parliamentarians.
 #+KEYWORDS: Politics
-#+STATUS: PROPOSED
 #+WORKING_GROUP: SBA Working Group
+#+TYPE: Issue
+#+STATUS: Proposed
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
-- [[#reference][Reference]]
+- [[#references][References]]
 
 * Introduction
+
 The aim is to improve the transpaency on how lobbyists meet with
 parliamentarians so that politicians are held accountable, and make decisions in
 the best interest of their constituents.
@@ -30,9 +31,7 @@ the best interest of their constituents.
   - David Pocock, Senator ACT
   #+end_quote
   
-
-* Reference
-
+* References
 - Reference :: David Pocock, Senator ACT. Inaugral speech to National Press
   Club, 21 Oct 2026
 

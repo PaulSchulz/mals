@@ -1,11 +1,11 @@
 #+ID: prop-6
 #+TITLE: Levy on Data Centres
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-11-24 Tue
 #+DESCRIPTION: Levy on Data Centres
 #+KEYWORDS: Resources, Tax
-#+STATUS: PROPOSED
+#+STATUS: Proposed
+#+TYPE: Issue
 #+WORKING_GROUP: SBA Working Group
 
 * Introduction

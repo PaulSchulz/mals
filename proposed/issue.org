@@ -1,13 +1,17 @@
 #+ID: prop-14
 #+TITLE: A new issue paper
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Tues 1 Dec 2026
 #+EDITOR: Editor
 #+TYPE: Example
+#+STATUS: PROPOSED
 
 * Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
 
 * Introduction
 
 This is an example of a new issue paper.
+
+* References

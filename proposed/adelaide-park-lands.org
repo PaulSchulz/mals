@@ -1,13 +1,17 @@
 #+ID: prop-9
 #+TITLE: Best use of Adelaide Park Lands
 #+JURISDICTION: South Australia
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Wed 2 Dec 2026
 #+KEYWORDS: Adelaide, Park Lands
 #+DESCRIPTION: What is the best way to use the Adelaide Parklands?
+#+TYPE: Issue
+#+STATUS: Proposed
 
 * Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#the-issue][The Issue]]
+- [[#references][References]]
 
 * Introduction
 Something something something Adelaide Park Lands, green space, trees, 
@@ -19,3 +23,5 @@ Adelaide is somewhat unique in that..
 
 If you want to start an argument in Adelaide raise the issue of development
 in the Parklands.
+
+* References

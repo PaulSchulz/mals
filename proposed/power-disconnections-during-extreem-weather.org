@@ -1,6 +1,21 @@
+#+ID: prop-18
+#+TITLE: Power Disconnections During Extreme Weather
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
+#+EDITOR: Paul Schulz <paul@mawsonlakes.org>
+#+DATE: 2026-12-09
+#+TYPE: Issue
+#+STATUS: Proposal
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
+
 * Introduction
 
-In the Northern Territory, energy customers have been disconnected from their electrical supply leading up to extreem hot weather events.
+In the Northern Territory, energy customers have been disconnected from their
+electrical supply leading up to extreme hot weather events.
 
+* References
 As reported by the ABC.
 
+Link: https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322

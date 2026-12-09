@@ -5,11 +5,14 @@
 #+DATE: 24 Nov 2026
 #+DESCRIPTION: Smart Meters require isolation swithes to be standards compiant
 #+KEYWORDS: Smart Meters
-JURISDICTION: South Australia
+#+JURISDICTION: South Australia
+#+TYPE: Issue
+#+STATUS: Proposed
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
 - [[#solutions][Solutions]]
+- [[#references][References]]
 
 * Introduction
 
@@ -56,4 +59,5 @@ with the wiring rules.
   of an isolation switch with the electricity company, free of an additional
   charge.
 
-  
+* References
+

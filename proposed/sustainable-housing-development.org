@@ -1,8 +1,11 @@
 #+ID: prop-11
-#+TITLE: Creating a Better Housing Industry
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+TITLE: Create a Better Housing Industry
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Wed 2 Dec 2026
+
+* Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
 
 * Introduction
 Housing development in Australia is not meeting the needs of Australians.

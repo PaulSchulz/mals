@@ -1,13 +1,21 @@
 #+ID: prop-18
 #+TITLE: Policies Schemes and Reviews
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-12-06
+#+TYPE: Issue
+#+STATUS: Proposal
 
-A better process is needed for policy creation, scheme implementation and service review.
+* Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#references][References]]
+
+* Introduction
+A better process is needed for policy creation, scheme implementation and
+service review.
 
 The current process often ends up with a failure to meet the needs of the people
 the schemes are ment to help, no one taking responsibility, and everyone trying
 to shift the blame somewhere else.
 
+* References
 Source: Facebook - The Snark Tank

@@ -1,12 +1,13 @@
 #+ID: prop-10
 #+TITLE: Using the Grunkle Market
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Tue 1 Dec 2026
 #+TYPE: Informational
 #+STATUS: PROPOSAL
 
 * Contents :TOC:
+- [[#introduction][Introduction]]
+- [[#what-is-the-grunkle-market][What is the Grunkle Market?]]
 
 * Introduction
 Grunkles (G$) and the Grunkle Market is a mechanism, like voting with

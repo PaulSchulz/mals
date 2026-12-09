@@ -1,21 +1,20 @@
 #+ID: mals-1
 #+TITLE: Make Australia Better (MALS) Documentation
-#+AUTHOR: Paul Schulz
-#+EMAIL: paul@mawsonlakes.org
+#+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-11-24 Tue
 #+DESCRIPTION: Description of the MALS collection
 #+KEYWORDS: MALS, summary, Something Better Australia
 #+STATUS: DRAFT
 #+WORKING_GROUP: SBA Working Group
-#+EDITOR_NAME: Paul Schulz
-#+EDITOR_EMAIL: paul@mawsonlakes.org
+#+EDITOR: Paul Schulz <paul@mawsonlakes.org>
 #+TYPE: Informational
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
   - [[#what-are-mals][What are MALS?]]
-- [[#document-keywords][Document keywords]]
+- [[#document-metadata][Document metadata]]
 - [[#status-of-a-mals-issue][Status of a MALS issue]]
+- [[#the-type-of-a-mals-document][The Type of a MALS document]]
 - [[#references][References]]
 
 * Introduction
@@ -75,29 +74,36 @@ better, it can then be marked as resolved.
 A MALS is a single document. It may reference other documents. Once accepted
 it cannot be changed.
 
-* Document keywords
+* Document metadata
+At the top of the document are keywords which provide meta-information on the
+contents of the rest of the document.
 
-At the top of the document document keywords provide meta-information
-on the contents of the rest of the document.
-
-The most common  of these are:
+The most common of these are:
 #+begin_src text
-#+ID: The document identifier. When a proposal, this can be a free-form
-      string. After acceptance as a draft, the document is given a identifier
-      of the form 'mals-N' where N is a sequential number.
-#+TITLE: The document title.
-#+SUBTITLE: — A secondary title.
-#+AUTHOR: — The author's name (defaults to user-full-name).
-#+EMAIL: — Contact email (defaults to user-mail-address).
-#+DATE: — A date, Org timestamp, or format string.
-#+DESCRIPTION: — A summary of the document (e.g., for HTML meta tags).
-#+KEYWORDS: — Meta keywords for indexing/SEO.
-#+WORKING_GROUP: - The group sponsoring this document.
-#+TYPE: - The type of this document - eg. Informational, Issue
-#+JURISTICTION: - Does this document only refer to particular Australian regions.
+  ,#+ID: The document identifier. When a proposal, this can be a free-form
+        string. After acceptance as a draft, the document is given a identifier
+        of the form 'mals-N' where N is a sequential number.
+  ,#+TITLE: The document title.
+  ,#+SUBTITLE: — A secondary title.
+  ,#+AUTHOR: — The author's name (defaults to user-full-name) and email.
+        A second author can be added by repeating the AUTHOR keyword line. 
+  ,#+DATE: — A date or Org timestamp.
+  ,#+DESCRIPTION: — A summary of the document (e.g., for HTML meta tags).
+  ,#+KEYWORDS: — Meta keywords for searching and indexing.
+  ,#+WORKING_GROUP: - The group sponsoring this document.
+  ,#+TYPE: - The type of this document - eg. Informational, Issue
+  ,#+STATUS: - The status of the MALS document (see below).
+#+end_src
+
+Other meta-information
+#+begin_src text
+  ,#+COLABORATORS: - Other people who have contributed to the document. Only the top
+        two contributors are directly listed as authors.
+  ,#+JURISTICTION: - Does this document only refer to particular Australian regions.
 #+end_src
 
 * Status of a MALS issue
+The status of a MALS takes one of the following values.
 
 - PROPOSED :: Initial version of a MALS document. Discuss.
 - DRAFT :: Accepted as a draft. Discussed without additional changes.
@@ -116,6 +122,20 @@ Process
             |          |             |
             `--------->`------------>`---------------> CLOSED/WITHDRAWN
 #+end_src
+
+* The Type of a MALS document
+A MALS issue document goes through a formal process to provide documentation
+that can be used to inform policy creation. There are other types of MALS
+documents which do not concern a particular issue, but are intended to be
+informational. There are other documents which have been submitted to
+the MALS editor but are unclassified.
+
+The following are the various types of documents being considered:
+
+- Issue :: Documentation on a particular issue.
+- Informational :: A document created for informational purposes.
+- Other :: A document which has been submitted outsode of the editing process. 
+
 * References
 
 The MALS process is modeled on the RFC document process of the Internet
