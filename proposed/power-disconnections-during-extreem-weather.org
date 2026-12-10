@@ -3,6 +3,8 @@
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+EDITOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-12-09
+#+DESCRIPTION: Power Disconnections During Extreme Weather
+#+KEYWORDS: Energy, Environment, Extreme Weather, Social Responsibility
 #+TYPE: Issue
 #+STATUS: Proposal
 

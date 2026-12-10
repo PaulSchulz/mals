@@ -1,5 +1,4 @@
 #+TITLE: MALS Index
-#+TYPE: Informational
 
 * Contents :TOC:
 - [[#by-status][By Status]]
@@ -23,7 +22,7 @@
 - [[file:proposed/mals-xxxxx-meter-isolation-switch-and-smart-meters.org][prop-8 Installation of Meter Isolation Switches and Smart Meter Installations]]
 - [[file:proposed/adelaide-park-lands.org][prop-9 Best use of Adelaide Park Lands]]
 - [[file:proposed/grunkle-market.org][prop-10 Using the Grunkle Market]]
-- [[file:proposed/sustainable-housing-development.org][prop-11 Creating a Better Housing Industry]]
+- [[file:proposed/sustainable-housing-development.org][prop-11 Create a Better Housing Industry]]
 - [[file:proposed/better-aged-care.org][prop-12 Better Aged Care]]
 - [[file:proposed/accurate-political-achievements-and-scorecards.org][prop-13 Accurate Political Achievements and Scorecards]]
 - [[file:proposed/issue.org][prop-14 A new issue paper]]
@@ -31,7 +30,8 @@
 - [[file:proposed/inflation-caused-by-corporate-profits.org][prop-16 Inflation Caused By Corporate Profits]]
 - [[file:proposed/make-australian-politics-work-better.org][prop-17 Make Australian Politics Work Better]]
 - [[file:proposed/policies-schemes-and-reviews.org][prop-18 Policies Schemes and Reviews]]
-- [[file:proposed/public-supermarkets.org][PROP-18 Public Supermarkets]]
+- [[file:proposed/power-disconnections-during-extreem-weather.org][prop-18 Power Disconnections During Extreme Weather]]
+- [[file:proposed/public-supermarkets.org][prop-19 Establish Public Supermarkets]]
 
 ** Draft
 - [[file:draft/mals-xxxxx-collection-of-issues-to-make-australia-better.org][mals-1 Make Australia Better (MALS) Documentation]]

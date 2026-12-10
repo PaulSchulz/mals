@@ -1,7 +1,9 @@
 #+ID: prop-18
-#+TITLE: Policies Schemes and Reviews
+#+TITLE: Policies, Schemes and Reviews
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-12-06
+#+DESCRIPTION: Policies, Schemes and Reviews
+#+KEYWORDS: Government, Accountability
 #+TYPE: Issue
 #+STATUS: Proposal
 

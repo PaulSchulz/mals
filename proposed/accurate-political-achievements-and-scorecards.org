@@ -2,6 +2,8 @@
 #+TITLE: Accurate Political Achievements and Scorecards
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Fri 4 Dec 2026
+#+DESCRIPTION: Scorecards for Political Parties
+#+KEYWORDS: Politics, Accountability
 #+TYPE: Issue
 #+STATUS: PROPOSED
 
@@ -14,6 +16,6 @@ There is a big difference between announcing that something will be done, and
 then actually doing it. Governments need to be scored on what they actually
 achieve, rather than what they say they are going to do.
 
-* Reference
+* References
 The source of the idea for this document came from Facebook - The Snark Tank
 

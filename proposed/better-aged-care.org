@@ -3,8 +3,10 @@
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Wed 2 Dec 2026
 #+EDITOR: Paul Schulz <paul@mawsonlakes.org>
-TYPE: Issue
-STATUS: PROPOSED
+#+DESCRIPTION: Better Aged Care is needed in Australia
+#+KEYWORDS: Aged Care, Health, Community
+#+TYPE: Issue
+#+STATUS: PROPOSED
 
 * Contents :TOC:
 - [[#introduction][Introduction]]

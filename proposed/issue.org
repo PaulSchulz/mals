@@ -3,6 +3,8 @@
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Tues 1 Dec 2026
 #+EDITOR: Editor
+#+DESCRIPTION: An example issue paper
+#+KEYWORDS: Example
 #+TYPE: Example
 #+STATUS: PROPOSED
 

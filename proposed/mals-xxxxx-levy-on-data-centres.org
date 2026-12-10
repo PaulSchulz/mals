@@ -8,6 +8,8 @@
 #+TYPE: Issue
 #+WORKING_GROUP: SBA Working Group
 
+* Contents :TOC:
+
 * Introduction
 
 - Proposal :: 5% levy on data centres

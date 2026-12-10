@@ -2,6 +2,9 @@
 #+TITLE: Inflation Caused By Corporate Profits
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Sat 6 Dec 2026
+#+EDITOR: Paul Schulz <paul@mawsonlakes.org>
+#+KEYWORDS: Economics, Inflation
+#+DESCRIPTION: Identifying inflation caused by corporations
 #+TYPE: Proposal
 #+STATUS: PROPOSED
 
@@ -10,7 +13,7 @@
 - [[#references][References]]
 
 * Introduction
-It has been argued by polititions and mentioned in the commercial media that
+It has been argued by politicians and mentioned in the commercial media that
 inflation is caused by higher wages. Wages have not kept up with inflation over
 the last 20 years, and yet we are now in a high inflation period, with the
 central banks increasing their interest rates.

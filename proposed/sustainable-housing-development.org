@@ -2,6 +2,8 @@
 #+TITLE: Create a Better Housing Industry
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Wed 2 Dec 2026
+#+DESCRIPTION: Document how we can create a better Australian housing industry
+#+KEYWORDS: Housing, Society
 
 * Contents :TOC:
 - [[#introduction][Introduction]]

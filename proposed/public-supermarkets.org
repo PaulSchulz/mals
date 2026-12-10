@@ -2,6 +2,8 @@
 #+TITLE: Establish Public Supermarkets
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: 2026-12-06
+#+DESCRIPTION: Establish Publicly Funded Supermarket
+#+KEYWORDS: Supermarkets, Community Services
 #+TYPE: Issue
 #+STATUS: Proposed
 

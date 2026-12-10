@@ -2,6 +2,8 @@
 #+TITLE: Using the Grunkle Market
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Tue 1 Dec 2026
+#+KEYWORDS: MALS
+#+DESCRIPTION: Using the Grunkle Market
 #+TYPE: Informational
 #+STATUS: PROPOSAL
 
@@ -46,4 +48,4 @@ If you are the author of a document and you would like it edited so that it
 can be accepted as a draft (which is the job of an editor) you can pay them 
 Grunkles to do that. You can sell them a *Yes* token for G$0.00.
 
-
+* References

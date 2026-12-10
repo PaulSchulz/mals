@@ -1,17 +1,17 @@
 #+ID: prop-15
-#+TITLE: Create a Government Bank
+#+TITLE: Create Public Banking System
 #+AUTHOR: Paul Schulz <paul@mawsonlakes.org>
 #+DATE: Fri 3 Dec 2026
 #+KEYWORDS: Banking, Finance
+#+DESCRIPTION: Create a Public Banking System
 #+TYPE: Issue
-#+STATUS: PROPOSED
+#+STATUS: Proposed
 
 * Contents :TOC:
 - [[#introduction][Introduction]]
 - [[#references][References]]
 
 * Introduction
-
 The Greens have a plan to make banking fairer and mortgages cheaper. 
 
 Australia’s Big Banks have been raking in mega-profits at the expense of home owners for decades. Every year they pocket billions of dollars for their shareholders, while gouging huge chunks of profit out of our monthly mortgage payments. What’s more, if we don’t pay up, they repossess and chuck us out of our own homes. 
@@ -26,3 +26,4 @@ This issue was raised by Abigail Boyd, Greens MP in New South Wales.
 
 https://www.abigailboyd.org/publicbanklaunch
 
+https://publicbankingnsw.com.au
